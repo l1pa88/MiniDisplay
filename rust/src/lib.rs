@@ -321,14 +321,16 @@ pub fn render_at(
                                     {
                                         let at = spec[2] as usize;
                                         let f = |i: usize| {
-                                            if matches!(spec[0], 1 | 5 | 6) && case == "sample" {
+                                            if matches!(spec[0], 1 | 5 | 6 | 7 | 8)
+                                                && case == "sample"
+                                            {
                                                 [40., 70., 25., 50., 90., 60., 20., 55., 80., 25.]
                                                     [i % 10]
                                             } else {
                                                 p as f64
                                             }
                                         };
-                                        if spec[0] == 6 {
+                                        if matches!(spec[0], 6 | 7 | 8) {
                                             return gauges::smooth(spec, f);
                                         }
                                         return gauges::digit(spec, f(at.saturating_sub(1)), f(at));
@@ -414,7 +416,6 @@ mod tests {
         raw[7] = 255;
         assert!(Record::parse(&raw).is_err());
     }
-
 
     #[test]
     fn clock_boundary_cases() {

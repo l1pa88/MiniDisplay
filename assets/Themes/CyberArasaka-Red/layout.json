@@ -1,0 +1,94 @@
+{
+  "metrics": {
+    "cpu.load_percent": {
+      "tag": 3,
+      "widget": "CPU/PERCENTAGE/TEXT",
+      "signed": false
+    },
+    "cpu.clock_mhz": {
+      "tag": 2,
+      "widget": "CPU/FREQUENCY/TEXT",
+      "signed": false
+    },
+    "cpu.temperature_c": {
+      "tag": 1,
+      "widget": "CPU/TEMPERATURE/TEXT",
+      "signed": false
+    },
+    "gpu.load_percent": {
+      "tag": 7,
+      "widget": "GPU/PERCENTAGE/TEXT",
+      "signed": false
+    },
+    "gpu.temperature_c": {
+      "tag": 5,
+      "widget": "GPU/TEMPERATURE/TEXT",
+      "signed": false
+    },
+    "gpu.clock_mhz": {
+      "tag": 6,
+      "widget": "GPU/FREQUENCY/TEXT",
+      "signed": false
+    },
+    "gpu.memory_used_gib": {
+      "tag": 9,
+      "widget": "GPU/MEMORY_USED/TEXT",
+      "signed": false
+    },
+    "ram.used_gib": {
+      "tag": 10,
+      "widget": "MEMORY/VIRTUAL/USED",
+      "signed": false
+    },
+    "ram.available_gib": {
+      "tag": 11,
+      "widget": "MEMORY/VIRTUAL/FREE",
+      "signed": false
+    },
+    "ram.load_percent": {
+      "tag": 12,
+      "widget": "MEMORY/VIRTUAL/PERCENT_TEXT",
+      "signed": false
+    },
+    "system_volume.used_gib": {
+      "tag": 15,
+      "widget": "DISK/USED/TEXT",
+      "signed": false
+    },
+    "system_volume.used_percent": {
+      "tag": 16,
+      "widget": "DISK/USED/PERCENT_TEXT",
+      "signed": false
+    },
+    "system_volume.total_gib": {
+      "tag": 14,
+      "widget": "DISK/TOTAL/TEXT",
+      "signed": false
+    },
+    "network.upload_mbps": {
+      "tag": 18,
+      "widget": "NET/WLO/UPLOAD/TEXT",
+      "signed": false
+    },
+    "network.download_mbps": {
+      "tag": 19,
+      "widget": "NET/WLO/DOWNLOAD/TEXT",
+      "signed": false
+    },
+    "weather.temperature_c": {
+      "tag": 22,
+      "widget": "WEATHER/temperature_c",
+      "signed": true
+    },
+    "weather.humidity_percent": {
+      "tag": 23,
+      "widget": "WEATHER/humidity_percent",
+      "signed": false
+    },
+    "weather.wind_mps": {
+      "tag": 24,
+      "widget": "WEATHER/wind_mps",
+      "signed": false
+    }
+  }
+}

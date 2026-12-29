@@ -1,0 +1,189 @@
+{
+  "start": 331345,
+  "sizes": {
+    "331345": 1083,
+    "332428": 465,
+    "332893": 465,
+    "333358": 512,
+    "333870": 516,
+    "334386": 330,
+    "334716": 816,
+    "335532": 180,
+    "335712": 324,
+    "336036": 480,
+    "336516": 864,
+    "337380": 1102,
+    "338482": 846,
+    "339328": 912,
+    "340240": 204,
+    "340444": 324,
+    "340768": 216,
+    "340984": 288,
+    "341272": 882,
+    "342154": 765,
+    "342919": 782,
+    "343701": 144,
+    "343845": 403,
+    "344248": 324,
+    "344572": 560,
+    "345132": 247,
+    "345379": 900,
+    "346279": 221,
+    "346500": 396,
+    "346896": 234,
+    "347130": 408375
+  },
+  "labels": {
+    "192": {
+      "text": "STATS",
+      "size": 19,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "256": {
+      "text": "CPU:",
+      "size": 15,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "320": {
+      "text": "GPU:",
+      "size": 15,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "384": {
+      "text": "RAM:",
+      "size": 16,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "448": {
+      "text": "CORE",
+      "size": 15,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "512": {
+      "text": "RTX",
+      "size": 15,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "576": {
+      "text": "MEMORY",
+      "size": 15,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "640": {
+      "text": "W",
+      "size": 12,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "704": {
+      "text": "RPM",
+      "size": 12,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "768": {
+      "text": "FAN %",
+      "size": 12,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "832": {
+      "text": "Temp:",
+      "size": 18,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "896": {
+      "text": "Speed:",
+      "size": 19,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "960": {
+      "text": "Temp:",
+      "size": 18,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1024": {
+      "text": "Gddr:",
+      "size": 19,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1088": {
+      "text": "°C",
+      "size": 12,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1152": {
+      "text": "MHz",
+      "size": 12,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1216": {
+      "text": "°C",
+      "size": 12,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1280": {
+      "text": "GiB",
+      "size": 12,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1344": {
+      "text": "Free:",
+      "size": 18,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1408": {
+      "text": "Used:",
+      "size": 17,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1472": {
+      "text": "6200",
+      "size": 17,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1536": {
+      "text": "G",
+      "size": 12,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1600": {
+      "text": "Mb/s",
+      "size": 13,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1664": {
+      "text": "C:",
+      "size": 18,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1728": {
+      "text": "SSD",
+      "size": 16,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1792": {
+      "text": "%",
+      "size": 13,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1856": {
+      "text": "Temp:",
+      "size": 18,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1920": {
+      "text": "°C",
+      "size": 13,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1984": {
+      "text": "CITY",
+      "size": 14,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "2048": {
+      "text": "°C",
+      "size": 13,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    }
+  },
+  "layers": {}
+}

@@ -1,0 +1,6 @@
+[
+  "#11 8b tag=2 gpu.load_percent @200,275: approximate horizontal bar",
+  "#15 8b tag=3 ram.load_percent @354,275: approximate horizontal bar",
+  "#3 8e  @332,18: estimated clock layout",
+  "#7 8b tag=1 cpu.load_percent @46,275: approximate horizontal bar"
+]

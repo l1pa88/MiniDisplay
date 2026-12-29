@@ -1,0 +1,15 @@
+[
+  "#10 92 tag=8 cpu.load_percent @65,64: box overlaps #6 92 tag=1 cpu.load_percent @68,92",
+  "#10 92 tag=8 cpu.load_percent @65,64: box overlaps #9 92 tag=7 cpu.load_percent @61,90",
+  "#11 92 tag=9 cpu.load_percent @86,53: box overlaps #10 92 tag=8 cpu.load_percent @65,64",
+  "#13 92 tag=11 cpu.load_percent @148,64: box overlaps #12 92 tag=10 cpu.load_percent @119,53",
+  "#14 92 tag=12 cpu.load_percent @166,90: box overlaps #13 92 tag=11 cpu.load_percent @148,64",
+  "#20 92 tag=13 gpu.load_percent @316,91: box overlaps #17 92 tag=3 gpu.load_percent @319,92",
+  "#21 92 tag=14 gpu.load_percent @319,64: box overlaps #17 92 tag=3 gpu.load_percent @319,92",
+  "#21 92 tag=14 gpu.load_percent @319,64: box overlaps #20 92 tag=13 gpu.load_percent @316,91",
+  "#22 92 tag=15 gpu.load_percent @340,54: box overlaps #21 92 tag=14 gpu.load_percent @319,64",
+  "#24 92 tag=17 gpu.load_percent @397,64: box overlaps #23 92 tag=16 gpu.load_percent @370,54",
+  "#25 92 tag=18 gpu.load_percent @414,91: box overlaps #24 92 tag=17 gpu.load_percent @397,64",
+  "#3 8e  @184,273: estimated clock layout",
+  "#9 92 tag=7 cpu.load_percent @61,90: box overlaps #6 92 tag=1 cpu.load_percent @68,92"
+]

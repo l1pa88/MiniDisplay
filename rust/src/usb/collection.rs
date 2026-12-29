@@ -229,7 +229,7 @@ fn terminal(alt: bool) -> Page {
     p.e.apply_color(a);
     let r = p.e.row_mut();
     r[42] = if alt { 5 } else { 6 };
-    r[50] = if alt { 8 } else { 12 };
+    r[50] = 8;
     r[11] = 0;
     r[61] = 1;
     set_rect(r, [21, 115, 264, 108]);

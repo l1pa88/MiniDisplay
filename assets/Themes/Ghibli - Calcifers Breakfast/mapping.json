@@ -1,0 +1,100 @@
+{
+  "metrics": {
+    "field_1": {
+      "tag": 1,
+      "source": "cpu.load_percent",
+      "signed": false
+    },
+    "field_2": {
+      "tag": 2,
+      "source": "gpu.load_percent",
+      "signed": false
+    },
+    "field_3": {
+      "tag": 3,
+      "source": "ram.load_percent",
+      "signed": false
+    },
+    "plot_4": {
+      "source": "cpu.load_percent",
+      "tag": 4,
+      "plot": [
+        2,
+        0,
+        1
+      ]
+    },
+    "plot_5": {
+      "source": "cpu.load_percent",
+      "tag": 5,
+      "plot": [
+        2,
+        1,
+        1
+      ]
+    },
+    "plot_6": {
+      "source": "cpu.load_percent",
+      "tag": 6,
+      "plot": [
+        2,
+        2,
+        1
+      ]
+    },
+    "plot_7": {
+      "source": "gpu.load_percent",
+      "tag": 7,
+      "plot": [
+        2,
+        0,
+        1
+      ]
+    },
+    "plot_8": {
+      "source": "gpu.load_percent",
+      "tag": 8,
+      "plot": [
+        2,
+        1,
+        1
+      ]
+    },
+    "plot_9": {
+      "source": "gpu.load_percent",
+      "tag": 9,
+      "plot": [
+        2,
+        2,
+        1
+      ]
+    },
+    "plot_10": {
+      "source": "ram.load_percent",
+      "tag": 10,
+      "plot": [
+        2,
+        0,
+        1
+      ]
+    },
+    "plot_11": {
+      "source": "ram.load_percent",
+      "tag": 11,
+      "plot": [
+        2,
+        1,
+        1
+      ]
+    },
+    "plot_12": {
+      "source": "ram.load_percent",
+      "tag": 12,
+      "plot": [
+        2,
+        2,
+        1
+      ]
+    }
+  }
+}

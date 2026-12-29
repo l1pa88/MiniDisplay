@@ -1,0 +1,155 @@
+{
+  "metrics": {
+    "field_1": {
+      "tag": 1,
+      "source": "cpu.load_percent",
+      "signed": false
+    },
+    "field_2": {
+      "tag": 2,
+      "source": "cpu.temperature_c",
+      "signed": false
+    },
+    "texture_7": {
+      "tag": 7,
+      "source": "cpu.load_percent",
+      "gauge": true,
+      "levels": 54,
+      "arc_start": 0
+    },
+    "texture_8": {
+      "tag": 8,
+      "source": "cpu.load_percent",
+      "gauge": true,
+      "levels": 54,
+      "arc_start": 9
+    },
+    "texture_9": {
+      "tag": 9,
+      "source": "cpu.load_percent",
+      "gauge": true,
+      "levels": 54,
+      "arc_start": 18
+    },
+    "texture_10": {
+      "tag": 10,
+      "source": "cpu.load_percent",
+      "gauge": true,
+      "levels": 54,
+      "arc_start": 27
+    },
+    "texture_11": {
+      "tag": 11,
+      "source": "cpu.load_percent",
+      "gauge": true,
+      "levels": 54,
+      "arc_start": 36
+    },
+    "texture_12": {
+      "tag": 12,
+      "source": "cpu.load_percent",
+      "gauge": true,
+      "levels": 54,
+      "arc_start": 45
+    },
+    "field_3": {
+      "tag": 3,
+      "source": "gpu.load_percent",
+      "signed": false
+    },
+    "field_4": {
+      "tag": 4,
+      "source": "gpu.temperature_c",
+      "signed": false
+    },
+    "texture_13": {
+      "tag": 13,
+      "source": "gpu.load_percent",
+      "gauge": true,
+      "levels": 54,
+      "arc_start": 0
+    },
+    "texture_14": {
+      "tag": 14,
+      "source": "gpu.load_percent",
+      "gauge": true,
+      "levels": 54,
+      "arc_start": 9
+    },
+    "texture_15": {
+      "tag": 15,
+      "source": "gpu.load_percent",
+      "gauge": true,
+      "levels": 54,
+      "arc_start": 18
+    },
+    "texture_16": {
+      "tag": 16,
+      "source": "gpu.load_percent",
+      "gauge": true,
+      "levels": 54,
+      "arc_start": 27
+    },
+    "texture_17": {
+      "tag": 17,
+      "source": "gpu.load_percent",
+      "gauge": true,
+      "levels": 54,
+      "arc_start": 36
+    },
+    "texture_18": {
+      "tag": 18,
+      "source": "gpu.load_percent",
+      "gauge": true,
+      "levels": 54,
+      "arc_start": 45
+    },
+    "field_5": {
+      "tag": 5,
+      "source": "ram.load_percent",
+      "signed": false
+    },
+    "texture_19": {
+      "tag": 19,
+      "source": "ram.load_percent",
+      "gauge": true,
+      "levels": 54,
+      "arc_start": 0
+    },
+    "texture_20": {
+      "tag": 20,
+      "source": "ram.load_percent",
+      "gauge": true,
+      "levels": 54,
+      "arc_start": 9
+    },
+    "texture_22": {
+      "tag": 22,
+      "source": "ram.load_percent",
+      "gauge": true,
+      "levels": 54,
+      "arc_start": 18
+    },
+    "texture_23": {
+      "tag": 23,
+      "source": "ram.load_percent",
+      "gauge": true,
+      "levels": 54,
+      "arc_start": 27
+    },
+    "texture_24": {
+      "tag": 24,
+      "source": "ram.load_percent",
+      "gauge": true,
+      "levels": 54,
+      "arc_start": 36
+    },
+    "texture_25": {
+      "tag": 25,
+      "source": "ram.load_percent",
+      "gauge": true,
+      "levels": 54,
+      "arc_start": 45
+    }
+  }
+}

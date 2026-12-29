@@ -1,0 +1,34 @@
+{
+  "metrics": {
+    "cpu.temperature_c": {
+      "tag": 1,
+      "widget": "Number 0",
+      "source": "cpu.temperature_c"
+    },
+    "gpu.temperature_c": {
+      "tag": 5,
+      "widget": "Number 1",
+      "source": "gpu.temperature_c"
+    },
+    "ram.load_percent": {
+      "tag": 12,
+      "widget": "Number 2",
+      "source": "ram.load_percent"
+    },
+    "system_disk.active_percent": {
+      "tag": 17,
+      "widget": "Number 3",
+      "source": "system_disk.active_percent"
+    },
+    "network.upload_mbps": {
+      "tag": 18,
+      "widget": "Number 4",
+      "source": "network.upload_mbps"
+    },
+    "network.download_mbps": {
+      "tag": 19,
+      "widget": "Number 5",
+      "source": "network.download_mbps"
+    }
+  }
+}

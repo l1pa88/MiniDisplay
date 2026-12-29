@@ -1,0 +1,182 @@
+{
+  "start": 390352,
+  "sizes": {
+    "390352": 280,
+    "390632": 234,
+    "390866": 266,
+    "391132": 252,
+    "391384": 490,
+    "391874": 630,
+    "392504": 559,
+    "393063": 480,
+    "393543": 663,
+    "394206": 330,
+    "394536": 1344,
+    "395880": 341,
+    "396221": 266,
+    "396487": 247,
+    "396734": 722,
+    "397456": 722,
+    "398178": 722,
+    "398900": 722,
+    "399622": 722,
+    "400344": 300,
+    "400644": 378,
+    "401022": 585,
+    "401607": 585,
+    "402192": 494,
+    "402686": 546,
+    "403232": 560,
+    "403792": 288,
+    "404080": 304,
+    "404384": 288
+  },
+  "labels": {
+    "192": {
+      "text": "ERIS",
+      "size": 12,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "256": {
+      "text": "C",
+      "size": 18,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "320": {
+      "text": "RH",
+      "size": 14,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "384": {
+      "text": "%",
+      "size": 18,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "448": {
+      "text": "WIND",
+      "size": 14,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "512": {
+      "text": "M/S",
+      "size": 18,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "576": {
+      "text": "INTEL",
+      "size": 13,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "640": {
+      "text": "CORE",
+      "size": 14,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "704": {
+      "text": "NVIDIA",
+      "size": 13,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "768": {
+      "text": "RTX",
+      "size": 15,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "832": {
+      "text": "SYSTEM RAM",
+      "size": 14,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "896": {
+      "text": "RAM",
+      "size": 14,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "960": {
+      "text": "C",
+      "size": 19,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1024": {
+      "text": "C",
+      "size": 19,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1088": {
+      "text": "MHZ",
+      "size": 19,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1152": {
+      "text": "MHZ",
+      "size": 19,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1216": {
+      "text": "GIB",
+      "size": 19,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1280": {
+      "text": "GIB",
+      "size": 19,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1344": {
+      "text": "GIB",
+      "size": 19,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1408": {
+      "text": "%",
+      "size": 20,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1472": {
+      "text": "GIB",
+      "size": 14,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1536": {
+      "text": "MBPS",
+      "size": 15,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1600": {
+      "text": "MBPS",
+      "size": 15,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1664": {
+      "text": "CPU",
+      "size": 13,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1728": {
+      "text": "GPU",
+      "size": 14,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1792": {
+      "text": "RAM",
+      "size": 14,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1856": {
+      "text": "%",
+      "size": 16,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1920": {
+      "text": "%",
+      "size": 16,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    },
+    "1984": {
+      "text": "%",
+      "size": 16,
+      "font": "C:\\Windows\\Fonts\\arialbd.ttf"
+    }
+  },
+  "layers": {}
+}

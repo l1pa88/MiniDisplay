@@ -1,0 +1,19 @@
+{
+  "metrics": {
+    "field_1": {
+      "tag": 1,
+      "source": "cpu.load_percent",
+      "signed": false
+    },
+    "field_2": {
+      "tag": 2,
+      "source": "gpu.load_percent",
+      "signed": false
+    },
+    "field_3": {
+      "tag": 3,
+      "source": "ram.load_percent",
+      "signed": false
+    }
+  }
+}

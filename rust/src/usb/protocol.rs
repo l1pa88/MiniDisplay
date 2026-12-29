@@ -65,7 +65,8 @@ impl Map {
                 ensure!(
                     matches!(
                         (mode, bank, idx),
-                        (6, 0..=5, 1..=4)
+                        (7 | 8, 0..=8, 1..=4)
+                            | (6, 0..=5, 1..=4)
                             | (5, 0..=1, 1..=10)
                             | (1, 0..=2, 1..=9)
                             | (2, 0..=2, 1)
@@ -113,7 +114,7 @@ impl Map {
                 } else {
                     (n, n)
                 };
-                if spec[0] == 6 {
+                if matches!(spec[0], 6 | 7 | 8) {
                     theme_inspector::gauges::smooth(spec, past) as f64
                 } else {
                     theme_inspector::gauges::digit(spec, c, o) as f64

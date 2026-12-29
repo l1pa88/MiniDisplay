@@ -1,0 +1,48 @@
+{
+  "start": 311296,
+  "sizes": {
+    "311296": 307200,
+    "618496": 16422,
+    "634918": 555,
+    "635473": 567,
+    "636040": 5016,
+    "641056": 570,
+    "641626": 567,
+    "642193": 5016,
+    "647209": 588,
+    "647797": 567,
+    "648364": 5016
+  },
+  "labels": {
+    "256": {
+      "text": "CPU",
+      "size": 20,
+      "font": "C:\\Windows\\Fonts\\cambriab.ttf"
+    },
+    "320": {
+      "text": "%",
+      "size": 28,
+      "font": "C:\\Windows\\Fonts\\cambriab.ttf"
+    },
+    "512": {
+      "text": "GPU",
+      "size": 20,
+      "font": "C:\\Windows\\Fonts\\cambriab.ttf"
+    },
+    "576": {
+      "text": "%",
+      "size": 28,
+      "font": "C:\\Windows\\Fonts\\cambriab.ttf"
+    },
+    "768": {
+      "text": "RAM",
+      "size": 20,
+      "font": "C:\\Windows\\Fonts\\cambriab.ttf"
+    },
+    "832": {
+      "text": "%",
+      "size": 28,
+      "font": "C:\\Windows\\Fonts\\cambriab.ttf"
+    }
+  }
+}

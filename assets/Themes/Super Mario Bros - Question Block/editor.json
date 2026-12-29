@@ -1,0 +1,48 @@
+{
+  "start": 311296,
+  "sizes": {
+    "311296": 307200,
+    "618496": 9450,
+    "627946": 720,
+    "628666": 300,
+    "628966": 4752,
+    "633718": 720,
+    "634438": 300,
+    "634738": 4752,
+    "639490": 656,
+    "640146": 300,
+    "640446": 4752
+  },
+  "labels": {
+    "256": {
+      "text": "CPU",
+      "size": 25,
+      "font": "C:\\Windows\\Fonts\\consolab.ttf"
+    },
+    "320": {
+      "text": "%",
+      "size": 27,
+      "font": "C:\\Windows\\Fonts\\consolab.ttf"
+    },
+    "512": {
+      "text": "GPU",
+      "size": 25,
+      "font": "C:\\Windows\\Fonts\\consolab.ttf"
+    },
+    "576": {
+      "text": "%",
+      "size": 27,
+      "font": "C:\\Windows\\Fonts\\consolab.ttf"
+    },
+    "768": {
+      "text": "RAM",
+      "size": 25,
+      "font": "C:\\Windows\\Fonts\\consolab.ttf"
+    },
+    "832": {
+      "text": "%",
+      "size": 27,
+      "font": "C:\\Windows\\Fonts\\consolab.ttf"
+    }
+  }
+}

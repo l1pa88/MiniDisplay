@@ -1,0 +1,50 @@
+{
+  "metrics": {
+    "field_1": {
+      "tag": 1,
+      "source": "cpu.load_percent",
+      "signed": false
+    },
+    "field_2": {
+      "tag": 2,
+      "source": "cpu.temperature_c",
+      "signed": false
+    },
+    "sprite_14": {
+      "tag": 14,
+      "source": "cpu.load_percent",
+      "gauge": true,
+      "levels": 9,
+      "arc_start": 0
+    },
+    "field_3": {
+      "tag": 3,
+      "source": "gpu.load_percent",
+      "signed": false
+    },
+    "field_4": {
+      "tag": 4,
+      "source": "gpu.temperature_c",
+      "signed": false
+    },
+    "sprite_15": {
+      "tag": 15,
+      "source": "gpu.load_percent",
+      "gauge": true,
+      "levels": 9,
+      "arc_start": 0
+    },
+    "field_5": {
+      "tag": 5,
+      "source": "ram.load_percent",
+      "signed": false
+    },
+    "sprite_16": {
+      "tag": 16,
+      "source": "ram.load_percent",
+      "gauge": true,
+      "levels": 9,
+      "arc_start": 0
+    }
+  }
+}

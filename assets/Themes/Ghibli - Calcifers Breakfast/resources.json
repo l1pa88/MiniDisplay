@@ -1,0 +1,13 @@
+{
+  "records": 18,
+  "free_records": 45,
+  "tags": 12,
+  "free_editor_tags": 50,
+  "highest_tag": 12,
+  "bytes": 1144114,
+  "free_bytes": 15633102,
+  "baked_labels": 3,
+  "estimated_safe_records": 31,
+  "tested_tags": 28,
+  "warning": null
+}

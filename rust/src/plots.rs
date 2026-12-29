@@ -16,7 +16,7 @@ pub(super) fn cost(r: &[u8]) -> usize {
     base + match r[42] {
         1 => 3 * (points(r) - 1),
         5 => 2 * points(r),
-        6 => 6 * points(r).div_ceil(4),
+        6 => 9 * points(r).div_ceil(4),
         2 => 3,
         3 => 5,
         4 => 6,
@@ -128,38 +128,23 @@ pub(super) fn make(r: &[u8], levels: u8) -> Result<Vec<Layer>> {
         }
     }
     match mode {
-        // Six vertical bands, each with three rows. Four columns share
-        // a decimal atlas. Zero is blank. Four crosses a band without drawing a false plateau.
+        // Nine bands. Each boundary is shared by the outgoing and incoming glyphs.
         6 => {
             let count = points(r).div_ceil(4);
             ensure!(w >= count as i32 * 8 && h >= 36, "Увеличьте размер графика");
             let stride = w / (count as i32 * 4);
             let origin = x + (w - stride * count as i32 * 4) / 2;
             for j in 0..count {
-                for bank in 0..6 {
-                    let top = h - h * (bank + 1) / 6;
-                    let height = h - h * bank / 6 - top;
+                for bank in 0..9 {
+                    let top = h - h * (bank + 1) / 9;
+                    let height = h - h * bank / 9 - top;
                     let n = (stride * height) as usize;
                     let mut mask = vec![0; n * 12];
                     for d in 1..=9usize {
-                        let level = (d - 1) % 3;
-                        let center = height as f32 * (2.5 - level as f32) / 3. - 0.5;
-                        let radius = (height as f32 / 15.).clamp(0.9, 2.);
                         for row in 0..height {
                             for col in 0..stride {
-                                let dy = row as f32 - center;
-                                let join = (d == 1 && dy > 0.)
-                                    || (d > 3 && d <= 6 && dy > 0.)
-                                    || (d > 6 && dy < 0.);
-                                let distance = if d == 4 {
-                                    col as f32
-                                } else if join {
-                                    dy.abs().min(col as f32)
-                                } else {
-                                    dy.abs()
-                                };
                                 mask[d * n + (row * stride + col) as usize] =
-                                    ((radius + 0.6 - distance) * 255.).clamp(0., 255.) as u8;
+                                    trace_pixel(d, row, col, height, stride);
                             }
                         }
                     }
@@ -167,7 +152,7 @@ pub(super) fn make(r: &[u8], levels: u8) -> Result<Vec<Layer>> {
                         bounds: [origin + j as i32 * 4 * stride, y + top, 4 * stride, height],
                         mask,
                         color: ink,
-                        signal: Some(json!([6, bank, count - j])),
+                        signal: Some(json!([if j == 0 { 8 } else { 7 }, bank, count - j])),
                     });
                 }
             }
@@ -321,6 +306,22 @@ pub fn digit(spec: [u8; 3], current: f64, older: f64) -> i32 {
     if k / 9 == bank { k % 9 + 1 } else { 0 }
 }
 
+// Two levels per band, on the top and bottom pixel.
+fn trace_pixel(d: usize, row: i32, col: i32, h: i32, _w: i32) -> u8 {
+    if d == 0 {
+        return 0;
+    }
+    let y = row as f32;
+    let end = (h - 1) as f32;
+    let dist = match d {
+        1 => end - y,
+        2 => y,
+        3 => (end - y).min(col as f32),
+        4 => y.min(col as f32),
+        _ => col as f32,
+    };
+    ((1.6 - dist) * 255.).clamp(0., 255.) as u8
+}
 /// Each digit draws the current level and the connection to the previous
 /// column. Omitted leading zeroes are transparent (right-aligned field).
 pub fn smooth(spec: [u8; 3], sample: impl Fn(usize) -> f64) -> i32 {
@@ -329,9 +330,34 @@ pub fn smooth(spec: [u8; 3], sample: impl Fn(usize) -> f64) -> i32 {
     let low = 3 * spec[1] as i32;
     let mut packed = 0;
     for lag in (base..base + 4).rev() {
-        let (prev, now) = (level(lag + 1), level(lag));
+        let now = level(lag);
+        let prev = if spec[0] == 8 && lag == base + 3 {
+            now
+        } else {
+            level(lag + 1)
+        };
         let (a, b) = (prev - low, now - low);
-        let digit = if (0..3).contains(&b) {
+        let digit = if matches!(spec[0], 7 | 8) {
+            let low = 2 * spec[1] as i32;
+            match (prev - low, now - low) {
+                (a, 0) => {
+                    if a > 0 {
+                        3
+                    } else {
+                        1
+                    }
+                }
+                (a, 1) => {
+                    if a < 1 {
+                        4
+                    } else {
+                        2
+                    }
+                }
+                (a, b) if (a >= 1 && b < 0) || (a <= 0 && b > 1) => 5,
+                _ => 0,
+            }
+        } else if (0..3).contains(&b) {
             if a == b {
                 1 + b
             } else if a < b {
@@ -360,5 +386,35 @@ fn packed_line_bands() {
     for bank in 0..6 {
         assert!(smooth([6, bank, 1], |i| if i == 0 { 100. } else { 0. }) % 10 > 0);
         assert!(smooth([6, bank, 1], |i| if i == 0 { 0. } else { 100. }) % 10 > 0);
+    }
+}
+
+#[test]
+fn no_overshoot() {
+    for a in 0..18 {
+        for b in 0..18 {
+            let y = |k: i32| k / 2 * 12 + (k % 2) * 11;
+            for bank in 0..9 {
+                let d = smooth([7, bank, 1], |i| {
+                    if i == 0 {
+                        b as f64 * 100. / 17.
+                    } else {
+                        a as f64 * 100. / 17.
+                    }
+                }) % 10;
+                for row in 0..12 {
+                    let pos = bank as i32 * 12 + 11 - row;
+                    if pos == y(a) {
+                        continue;
+                    }
+                    assert_eq!(
+                        trace_pixel(d as usize, row, 0, 12, 8) == 255,
+                        (y(a.min(b))..=y(a.max(b))).contains(&pos),
+                        "{a}->{b} at {pos}"
+                    );
+                    assert_eq!(trace_pixel(d as usize, row, 6, 12, 8) == 255, pos == y(b));
+                }
+            }
+        }
     }
 }

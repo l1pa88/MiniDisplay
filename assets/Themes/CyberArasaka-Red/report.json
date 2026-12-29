@@ -1,0 +1,6 @@
+[
+  "#11 8b tag=12 ram.load_percent @113,268: approximate horizontal bar",
+  "#23 8e  @402,0: estimated clock layout",
+  "#24 8e  @360,296: estimated clock layout",
+  "#4 8b tag=3 cpu.load_percent @113,138: approximate horizontal bar"
+]

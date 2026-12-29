@@ -250,7 +250,7 @@ pub fn compile(src: &[u8], mapping: &Value) -> Result<(Vec<u8>, Value)> {
             }
             if let Some(spec) = signal {
                 dst[0] = 0x92;
-                let compact = spec[0] == 6;
+                let compact = matches!(spec[0].as_u64(), Some(6 | 7 | 8));
                 if compact {
                     dst[11] = 2;
                 }
